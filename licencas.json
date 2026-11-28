@@ -1,36 +1,61 @@
 {
  "dados": {
-  "publicado": "2026-11-28T10:05:39",
+  "publicado": "2026-11-28T11:03:20",
   "politica": {
-   "teste_dias": 15,
+   "teste_dias": 14,
    "tolerancia_offline_dias": 10,
-   "carencia_dias": 5
+   "carencia_dias": 5,
+   "teste_ajustado": true
   },
   "planos": {
    "Teste": {
-    "usuarios": 3,
+    "computadores": 5,
+    "usuarios": 5,
     "rede": true,
     "ia": true
    },
    "Essencial": {
+    "computadores": 1,
     "usuarios": 1,
     "rede": false,
-    "ia": true
+    "ia": true,
+    "antigo": true
    },
    "Profissional": {
+    "computadores": 3,
     "usuarios": 3,
     "rede": true,
-    "ia": true
+    "ia": true,
+    "antigo": true
    },
    "Premium": {
+    "computadores": 8,
     "usuarios": 8,
     "rede": true,
-    "ia": true
+    "ia": true,
+    "antigo": true
    },
    "Equipe": {
-    "usuarios": 30,
+    "computadores": 0,
+    "usuarios": 999,
     "rede": true,
-    "ia": true
+    "ia": true,
+    "suporte_prioritario": true,
+    "descricao": "computadores ilimitados + suporte prioritário"
+   },
+   "Individual": {
+    "computadores": 1,
+    "usuarios": 1,
+    "rede": false,
+    "ia": true,
+    "descricao": "1 computador, contador autônomo"
+   },
+   "Escritório": {
+    "computadores": 5,
+    "usuarios": 5,
+    "rede": true,
+    "ia": true,
+    "descricao": "até 5 computadores em rede"
    }
   },
   "licencas": {
@@ -47,5 +72,5 @@
    "site": ""
   }
  },
- "assinatura": "VbawY2GAP77058VfVyH9lNa46ezZnFcCQmNoqB8DqviNezP5k39tSXKrHhDBYreIGlW6VTUwFZ9E4xTYTKk9BA=="
+ "assinatura": "fM/uqwv/rKo6BN9uLm5yaHQ0aaF06DCc5Y5MasenGkU1rDSdXuTs9agyG3y4tC7EkdV6Okb6kYpATfPyCN6/Bg=="
 }
