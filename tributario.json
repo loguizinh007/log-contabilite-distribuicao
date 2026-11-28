@@ -1,6 +1,6 @@
 {
  "dados": {
-  "publicado": "2026-11-28T09:19:31",
+  "publicado": "2026-11-28T10:05:39",
   "itens": [
    {
     "id": "rt-2027-cbs",
@@ -24,7 +24,7 @@
     "categoria": "Reforma Tributária",
     "nivel": "medio",
     "titulo": "Alíquota de referência da CBS ainda depende de resolução do Senado",
-    "resumo": "O Senado deve fixar as alíquotas de referência por resolução. Estudos (IFI/Senado, nov/2026) projetam a CBS em torno de 11,3%; é projeção, não regra. O Log Contabilite usa estimativas marcadas “conferir” até a publicação oficial.",
+    "resumo": "O Senado deve fixar as alíquotas de referência por resolução. Estudos (IFI/Senado, nov/2026) projetam a CBS em torno de 11,3%; é projeção, não regra. O Logcontability usa estimativas marcadas “conferir” até a publicação oficial.",
     "afeta": "Simulações de carga 2027+ e precificação.",
     "vigencia": "",
     "norma": "LC 214/2025 (alíquotas de referência)",
@@ -112,7 +112,7 @@
     "categoria": "Trabalhista / Previdência",
     "nivel": "alto",
     "titulo": "Salário mínimo de R$ 1.621 e teto do INSS de R$ 8.475,55 em 2026",
-    "resumo": "Salário mínimo de R$ 1.621,00 desde 1º/01/2026 (Decreto 12.797/2025). Teto do INSS de R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13/2026). INSS do MEI: R$ 81,05 (5% do mínimo). As tabelas do Log Contabilite já usam esses valores.",
+    "resumo": "Salário mínimo de R$ 1.621,00 desde 1º/01/2026 (Decreto 12.797/2025). Teto do INSS de R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13/2026). INSS do MEI: R$ 81,05 (5% do mínimo). As tabelas do Logcontability já usam esses valores.",
     "afeta": "Folha, pró-labore, MEI, rescisões e férias.",
     "vigencia": "2026-01-01",
     "norma": "Decreto 12.797/2025; Portaria Interministerial MPS/MF 13/2026",
@@ -140,5 +140,5 @@
    }
   ]
  },
- "assinatura": "yCY9Gb0/widi5T6uExOVOk02Rr/uk+zCLkY1203fanaI1VuLk/mWw/7i18JNxVV5ELeqRORpIX2uGEuwZGkZBg=="
+ "assinatura": "KaEO1nK/2wrZdXjLBKU1CT9Q5GjICm7CAnrVmqeZtEJ/edO69w141n9/wQYwShheFg8WzjS0GyCw0aqQdiNaAA=="
 }
