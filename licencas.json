@@ -1,6 +1,6 @@
 {
  "dados": {
-  "publicado": "2026-11-28T18:04:27",
+  "publicado": "2026-11-28T18:04:29",
   "politica": {
    "teste_dias": 14,
    "tolerancia_offline_dias": 10,
@@ -69,7 +69,7 @@
    "e03e4a598cf5a4424c81e862e6a02d11": {
     "status": "ativa",
     "plano": "Equipe",
-    "validade": "2026-12-28",
+    "validade": "2100-01-30",
     "mensagem": "",
     "pedido": ""
    }
@@ -80,5 +80,5 @@
    "site": ""
   }
  },
- "assinatura": "Ja2bjsRwAUh/rYyekFqVpAZZP0P58amLy4u5Z9BhM03qD78T7KAp8/TpgdGhlwnR6wXotTZApoTSR1GHc4SLDg=="
+ "assinatura": "U6JfkO2QqLY6WTg2eGa/+Kmg4kmbsR0HfJyhzgsjUS/7hvN9I7b3eCf3+7x0xc3v2j0coQpIljmIVYEeDrnSAg=="
 }
