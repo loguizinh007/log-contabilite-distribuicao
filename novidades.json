@@ -1,0 +1,40 @@
+{
+ "dados": {
+  "publicado": "2026-11-28T09:19:16",
+  "itens": [
+   {
+    "versao": "1.0.0",
+    "data": "2026-11-28",
+    "titulo": "Central do sistema: atualização automática, backup e suporte",
+    "itens": [
+     "Atualizações automáticas e assinadas: o programa avisa, baixa, confere e instala sozinho; se algo falhar, volta a versão anterior.",
+     "Backup automático diário com retenção (7/15/30 dias), backup manual, verificação de integridade, restauração e opção criptografada.",
+     "Banco de dados com migrações versionadas (cópia antes de cada mudança de estrutura).",
+     "Nova aba Novidades com “Mudanças tributárias” atualizadas pela internet.",
+     "Central de suporte: abrir chamado, pacote de diagnóstico sem dados de clientes, perguntas frequentes.",
+     "Assinatura do programa com período de teste e funcionamento sem internet por alguns dias.",
+     "Registro de auditoria das operações importantes (quem fez o quê e quando)."
+    ]
+   },
+   {
+    "versao": "0.9.8",
+    "data": "2026-11-27",
+    "titulo": "Rede do escritório",
+    "itens": [
+     "Um computador vira servidor e os outros se conectam; tudo aparece para todos na hora.",
+     "Mostra quem está mexendo em cada protocolo; proteção contra duas pessoas salvarem por cima uma da outra."
+    ]
+   },
+   {
+    "versao": "0.9.7",
+    "data": "2026-11-26",
+    "titulo": "Ferramentas preenchidas pela ficha",
+    "itens": [
+     "Ferramentas puxam dados do cliente e do funcionário, com indicação de origem e “Começar do zero”.",
+     "Rescisão e férias com demonstrativo verba a verba; DAS para início de atividade."
+    ]
+   }
+  ]
+ },
+ "assinatura": "fKCt/s1W58TcLzWp3P4lSUvG6reqs3OoC4ynx9cRtyOfSweF1cYWorthoF09TEk/iNtos0CSlbPDuY1xDZatCQ=="
+}

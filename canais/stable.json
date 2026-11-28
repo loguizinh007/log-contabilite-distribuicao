@@ -1,0 +1,14 @@
+{
+ "dados": {
+  "canal": "stable",
+  "versao": "1.0.0",
+  "publicado": "2026-11-28T09:19:16",
+  "notas": [],
+  "pacote": "pacotes/LogContabilite-1.0.0.zip",
+  "sha256": "db950e6a76fa3d26faa7991d93b4e26d72fda83083e91e13ce91d1a2d6266c66",
+  "tamanho": 572192,
+  "obrigatoria": false,
+  "minima": ""
+ },
+ "assinatura": "sYzEv4ZNgyECR2bfGiI898cllaBp4VE/3/ZB7dfefPrzOkyclxGigDKZkIumLw4lzeoBmTDNAA+oW81+mzNLAg=="
+}
