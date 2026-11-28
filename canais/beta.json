@@ -2,20 +2,16 @@
  "dados": {
   "canal": "beta",
   "versao": "1.0.2",
-  "publicado": "2026-11-28T10:05:21",
-  "notas": [
-   "Corrigido: a janela podia travar (Não está respondendo) ao abrir ou trocar de tela.",
-   "O programa agora se chama Logcontability, igual à logo. Seus dados, anexos e configurações continuam onde estavam.",
-   "Logo legível também no tema claro."
-  ],
+  "publicado": "2026-11-28T10:30:50",
+  "notas": [],
   "pacote": "pacotes/LogContabilite-1.0.2.zip",
-  "sha256": "5d9e8f84acac6cb449fec249bf86484b185c69b56078822753192a1e90844620",
+  "sha256": "7bdd0cc4e60b4ea631299c2c5bc4ca3d125bea5689f9f5f093dbf15a1b5c2068",
   "tamanho": 663399,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "d967b4c43e4823142aec59beafa55537a8cfefc5f80d2619139ad423c4bdf7f0",
-  "instalador_tamanho": 698406
+  "instalador_sha256": "f504d7445aa88e8cfa72b809eb6f325f0be2da35ed3cb812f7fbf46e35ae1eb8",
+  "instalador_tamanho": 698755
  },
- "assinatura": "960VkwczLNrdwggjFVF9NN5tZQrxauFAXRRv2o5n8nPuHGSfVckJo0dNm6Ou95CyDEpjphAb3Tgq3u6ihwX+BA=="
+ "assinatura": "4VMvc+KvbUQhwl3WBuLPFJ7hR3ToLiZ6z0hctaeUVGfdG8qe77ewAIS6Ylci2MhJ2C/NiIT4p1rq2709JHcrAQ=="
 }
