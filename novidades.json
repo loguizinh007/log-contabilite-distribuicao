@@ -1,7 +1,18 @@
 {
  "dados": {
-  "publicado": "2026-11-28T13:25:43",
+  "publicado": "2026-11-28T13:51:53",
   "itens": [
+   {
+    "versao": "1.0.10",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.10",
+    "itens": [
+     "Controle da assinatura em tempo real: mudanças do fornecedor chegam em até 1 minuto",
+     "Cadastro no primeiro acesso com escolha do plano e pedido de assinatura direto pelo programa",
+     "Mais proteção da licença (data do computador e cópia local conferidas)"
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.9",
     "data": "2026-11-28",
@@ -122,5 +133,5 @@
    }
   ]
  },
- "assinatura": "MZ2sG/jc+D8+/QGKhfmRhbBt3mgQBVeAR4j4fvOHtVnqQdd3n9s+wLRcqhJ6aj8e5t6dSJFYhQ1T4dYTGhENBw=="
+ "assinatura": "Aqix37AyERSGxsqqv2DMh6mJS57RqvEDJaDMjKpUbKWg2VD+UyIjcCpKoHqxT1iucppK+2Wp5pehnocwb3lfCg=="
 }

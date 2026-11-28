@@ -1,19 +1,21 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.9",
-  "publicado": "2026-11-28T13:25:43",
+  "versao": "1.0.10",
+  "publicado": "2026-11-28T13:51:53",
   "notas": [
-   "Planos para assinar com o botão Quero este plano (WhatsApp, e-mail ou chamado); preço por plano; Termos de uso e licença aceitos no primeiro acesso."
+   "Controle da assinatura em tempo real: mudanças do fornecedor chegam em até 1 minuto",
+   "Cadastro no primeiro acesso com escolha do plano e pedido de assinatura direto pelo programa",
+   "Mais proteção da licença (data do computador e cópia local conferidas)"
   ],
-  "pacote": "pacotes/LogContabilite-1.0.9.zip",
-  "sha256": "21a6f9534134dc49c9e7f9cfea0fafb2716d573023d58353e27a315363b11ae2",
-  "tamanho": 682983,
+  "pacote": "pacotes/LogContabilite-1.0.10.zip",
+  "sha256": "0536ed7f624fcac60720ab2bef8e9481ea582476d4300faf1dc553a7fb73eade",
+  "tamanho": 686756,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "bf2cd1028e53506533e3d73592cd5a4ca37cf3919b49215cd1eab7ec066a630f",
-  "instalador_tamanho": 719381
+  "instalador_sha256": "217f4cb833e528593b3c4ce5ef45110cc1e3c713f9ebe40660b07d0ea63df3b9",
+  "instalador_tamanho": 722625
  },
- "assinatura": "HfGx7AM4GbrLivYqjcCrbVQzyX7NCzTtt8lghNs7oth4UoX5nQAW5QuPD22dnJCzzTn3Mk5zfkWw3LeYd8pfAQ=="
+ "assinatura": "Wy7mkSMSkblKXlMIE4sH0Xy0kgG1/xjkSRYNnx+s0wZ9aN1vsxp6FnDFJvFxy1e0BnJ0AhbeKBcoJSxOuu+qCg=="
 }
