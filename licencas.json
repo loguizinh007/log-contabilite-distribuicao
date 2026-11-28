@@ -1,6 +1,6 @@
 {
  "dados": {
-  "publicado": "2026-11-28T13:30:37",
+  "publicado": "2026-11-28T13:48:41",
   "politica": {
    "teste_dias": 14,
    "tolerancia_offline_dias": 10,
@@ -59,11 +59,19 @@
    }
   },
   "licencas": {
+   "65110797280c9c446ce98ac6aa72fb1d": {
+    "status": "teste",
+    "plano": "Teste",
+    "validade": "2026-12-12",
+    "mensagem": "",
+    "pedido": ""
+   },
    "e03e4a598cf5a4424c81e862e6a02d11": {
     "status": "ativa",
     "plano": "Equipe",
     "validade": "2100-01-30",
-    "mensagem": ""
+    "mensagem": "",
+    "pedido": ""
    }
   },
   "contato": {
@@ -72,5 +80,5 @@
    "site": ""
   }
  },
- "assinatura": "s9nxxvwHs1lWOtlqeNf4WmAfcaT8RzTjFSsMkUOMwcahJbNc1DbDdZtWLGMoPKaWfTpmoOVaKyyUGMfrU+1oAw=="
+ "assinatura": "0J4cZv4KsIR6RiF8qLBjWE+qe7pY3W/QInoUzFEb9sCzFPaH6bu6AGcVnhn12dHagoNaSHX1dg9Elu7yDNmjAA=="
 }
