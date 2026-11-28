@@ -1,7 +1,19 @@
 {
  "dados": {
-  "publicado": "2026-11-28T09:19:31",
+  "publicado": "2026-11-28T09:53:13",
   "itens": [
+   {
+    "versao": "1.0.1",
+    "data": "2026-11-28",
+    "titulo": "Calculadoras novas da Receita",
+    "itens": [
+     "Calculadoras oficiais da Receita atualizadas e conferidas: regime regular 1.7.3 e Simples Nacional 1.0.2 (novas tabelas de cClassTrib, NBS, NCM e municípios; correção do fator R).",
+     "Botão Atualizar as calculadoras em Atualizações e backup: baixa o instalador conferido e refaz só o Java 25 e as calculadoras, sem tocar nos seus dados.",
+     "O instalador passou a baixar exatamente as versões testadas da Receita (antes pegava a do dia e podia falhar com a migração da Receita para o Java 25).",
+     "Depois de atualizar, as telas novas aparecem na hora (sem ficar com a versão antiga guardada)."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.0",
     "data": "2026-11-28",
@@ -36,5 +48,5 @@
    }
   ]
  },
- "assinatura": "n4SXqWix734r+TBS2DZr26y5+KTA0dOls52Jrn1iGgC/5W+Z64vc74O/Qh5AHwFREDXjeiMtlm468dy1O6ZsCQ=="
+ "assinatura": "VERKb3RYFqyZWT6nRNY2Y4ZKcm6vkqewXb4v2u+92GjZsAYqDA1SjngFaK52KHXSc/p+Yz+RNW4YE86RlI84CQ=="
 }

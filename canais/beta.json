@@ -1,14 +1,22 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.0",
-  "publicado": "2026-11-28T09:19:16",
-  "notas": [],
-  "pacote": "pacotes/LogContabilite-1.0.0.zip",
-  "sha256": "db950e6a76fa3d26faa7991d93b4e26d72fda83083e91e13ce91d1a2d6266c66",
-  "tamanho": 572192,
+  "versao": "1.0.1",
+  "publicado": "2026-11-28T09:53:13",
+  "notas": [
+   "Calculadoras oficiais da Receita atualizadas e conferidas: regime regular 1.7.3 e Simples Nacional 1.0.2 (novas tabelas de cClassTrib, NBS, NCM e municípios; correção do fator R).",
+   "Botão Atualizar as calculadoras em Atualizações e backup: baixa o instalador conferido e refaz só o Java 25 e as calculadoras, sem tocar nos seus dados.",
+   "O instalador passou a baixar exatamente as versões testadas da Receita (antes pegava a do dia e podia falhar com a migração da Receita para o Java 25).",
+   "Depois de atualizar, as telas novas aparecem na hora (sem ficar com a versão antiga guardada)."
+  ],
+  "pacote": "pacotes/LogContabilite-1.0.1.zip",
+  "sha256": "5f726db800e5f3c244373fc39ecf45df1bd18550d5ee1a9bb7c4363029c7cafa",
+  "tamanho": 574098,
   "obrigatoria": false,
-  "minima": ""
+  "minima": "",
+  "instalador": "instalador/Instalar_Log_Contabilite.zip",
+  "instalador_sha256": "fa201712396ce56052d4018610e1874d1a3f064b24d7fc9082530c0ed4dbcf99",
+  "instalador_tamanho": 606122
  },
- "assinatura": "KuVWBUiDVKPhunhZPPTOvX3VO70HrXycuvFyh0sOESGCFSHLfOfAKf/B312z12x0lRwonfzBhF9vUzKHVbz1Cw=="
+ "assinatura": "cUEL/yH1GlJKyFRQ9NnHE2D3bW9QX0iMeh210eNrIFf3GqkhOKTmqOT6QN2+XGekmnL1vnYNG2tXv2hv8ASnBQ=="
 }
