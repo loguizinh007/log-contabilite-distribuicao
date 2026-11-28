@@ -1,0 +1,44 @@
+{
+ "dados": {
+  "publicado": "2026-11-28T09:19:31",
+  "politica": {
+   "teste_dias": 15,
+   "tolerancia_offline_dias": 10,
+   "carencia_dias": 5
+  },
+  "planos": {
+   "Teste": {
+    "usuarios": 3,
+    "rede": true,
+    "ia": true
+   },
+   "Essencial": {
+    "usuarios": 1,
+    "rede": false,
+    "ia": true
+   },
+   "Profissional": {
+    "usuarios": 3,
+    "rede": true,
+    "ia": true
+   },
+   "Premium": {
+    "usuarios": 8,
+    "rede": true,
+    "ia": true
+   },
+   "Equipe": {
+    "usuarios": 30,
+    "rede": true,
+    "ia": true
+   }
+  },
+  "licencas": {},
+  "contato": {
+   "whatsapp": "",
+   "email": "",
+   "site": ""
+  }
+ },
+ "assinatura": "OlaqAjgeLewYfCJN4lmUpyr9uIMAfcSWLosdg48Yvj8k0CbSbwo2Aqk6ieNMRio5bNsUeAvyFP1obspGPMLXAQ=="
+}

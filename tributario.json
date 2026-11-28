@@ -1,0 +1,144 @@
+{
+ "dados": {
+  "publicado": "2026-11-28T09:19:31",
+  "itens": [
+   {
+    "id": "rt-2027-cbs",
+    "data": "2026-11-27",
+    "categoria": "Reforma Tributária",
+    "nivel": "alto",
+    "titulo": "Janeiro de 2027: começa a cobrança da CBS e acabam PIS e Cofins",
+    "resumo": "Pela LC 214/2025, a partir de 1º/01/2027 a CBS passa a ser cobrada de verdade (com redução de 0,1 ponto no ano), PIS e Cofins são extintos e o IPI fica zerado, exceto para produtos da Zona Franca de Manaus. O IBS segue em 0,1% (estadual) em 2027 e 2028. Começa também o Imposto Seletivo sobre produtos específicos.",
+    "afeta": "Todos os clientes do Lucro Presumido e Real; revisar cadastro de produtos (cClassTrib), preço e contratos.",
+    "vigencia": "2027-01-01",
+    "norma": "EC 132/2023 e LC 214/2025",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "ferramentas": [
+     "Simulador de Impacto",
+     "Reforma Tributária"
+    ]
+   },
+   {
+    "id": "rt-aliquota-ref",
+    "data": "2026-11-27",
+    "categoria": "Reforma Tributária",
+    "nivel": "medio",
+    "titulo": "Alíquota de referência da CBS ainda depende de resolução do Senado",
+    "resumo": "O Senado deve fixar as alíquotas de referência por resolução. Estudos (IFI/Senado, nov/2026) projetam a CBS em torno de 11,3%; é projeção, não regra. O Log Contabilite usa estimativas marcadas “conferir” até a publicação oficial.",
+    "afeta": "Simulações de carga 2027+ e precificação.",
+    "vigencia": "",
+    "norma": "LC 214/2025 (alíquotas de referência)",
+    "fonte": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
+    "conferir": true
+   },
+   {
+    "id": "sn-cgsn-196",
+    "data": "2026-11-26",
+    "categoria": "Simples Nacional",
+    "nivel": "alto",
+    "titulo": "Simples Nacional: novas regras para a entrada da CBS e do IBS (Resolução CGSN nº 196/2026)",
+    "resumo": "O CGSN ajustou as regras do Simples para 2027 e a Receita apresentou o novo PGDAS integrado à apuração assistida de CBS/IBS a partir de 1º/01/2027. Quem optou por recolher IBS/CBS por fora do DAS no 1º semestre de 2027 pode desistir até 20/12/2026 (Res. CGSN 194/2026).",
+    "afeta": "Clientes do Simples, principalmente quem vende para empresas (crédito do comprador).",
+    "vigencia": "2027-01-01",
+    "norma": "Resoluções CGSN nº 194 e 196/2026",
+    "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+    "conferir": true,
+    "prazo": "2026-12-20"
+   },
+   {
+    "id": "dere-fase2",
+    "data": "2026-11-25",
+    "categoria": "Obrigações acessórias",
+    "nivel": "medio",
+    "titulo": "DeRE: primeira entrega mensal da 2ª fase adiada para 15/12/2026",
+    "resumo": "A primeira entrega dos eventos periódicos mensais da segunda fase da DeRE passou para 15/12/2026, com informações da competência de novembro.",
+    "afeta": "Contribuintes obrigados à DeRE (instituições financeiras, seguros, planos de saúde e outros regimes específicos).",
+    "vigencia": "2026-12-15",
+    "norma": "Ato da RFB (conferir número)",
+    "fonte": "https://radardareformatributaria.com/radar-reforma-tributaria-o-que-mudou-novembro-2026/",
+    "conferir": true,
+    "prazo": "2026-12-15"
+   },
+   {
+    "id": "cnpj-rural",
+    "data": "2026-11-18",
+    "categoria": "Reforma Tributária",
+    "nivel": "info",
+    "titulo": "Produtor rural e transportador autônomo: dispensa de CNPJ até 2028",
+    "resumo": "O Ato Conjunto RFB/CGIBS nº 8 (18/11/2026) dispensou, até o fim de 2028, a inscrição no CNPJ para produtores rurais e transportadores autônomos que não optaram pelo regime regular de IBS/CBS.",
+    "afeta": "Clientes produtores rurais pessoa física e TAC.",
+    "vigencia": "2026-11-18",
+    "norma": "Ato Conjunto RFB/CGIBS nº 8/2026",
+    "fonte": "https://lexology.com/library/detail.aspx?g=4366b5b8-d536-4c49-a690-c54083ed3f57",
+    "conferir": true
+   },
+   {
+    "id": "lc224-presumido",
+    "data": "2026-04-01",
+    "categoria": "IRPJ/CSLL",
+    "nivel": "alto",
+    "titulo": "Lucro Presumido: presunção 10% maior na receita acima de R$ 5 milhões por ano",
+    "resumo": "A LC 224/2025 aumentou em 10% os percentuais de presunção do IRPJ e da CSLL sobre a parcela da receita bruta anual que passar de R$ 5 milhões (ex.: serviços 32% → 35,2% sobre o excedente). Vale desde o 2º trimestre de 2026, com controle trimestral (IN RFB nº 2.306/2026). Há discussão judicial sobre a regra.",
+    "afeta": "Clientes do Lucro Presumido com faturamento anual acima de R$ 5 milhões.",
+    "vigencia": "2026-04-01",
+    "norma": "LC 224/2025, art. 4º; IN RFB 2.306/2026",
+    "fonte": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/beneficios-fiscais/perguntas-e-respostas-reducao-de-beneficios-v2.pdf",
+    "ferramentas": [
+     "Lucro Presumido",
+     "Comparador de regimes"
+    ],
+    "conferir": true
+   },
+   {
+    "id": "irpf-15270",
+    "data": "2026-01-01",
+    "categoria": "IRPF / Folha",
+    "nivel": "alto",
+    "titulo": "IRPF: isenção até R$ 5.000 por mês e retenção de 10% sobre dividendos altos",
+    "resumo": "A Lei 15.270/2025 isenta do IR quem ganha até R$ 5.000/mês desde janeiro de 2026, com redução gradual até R$ 7.350. Também criou a retenção de 10% na fonte sobre lucros e dividendos acima de R$ 50 mil por mês pagos pela mesma empresa à mesma pessoa física e a tributação mínima de altas rendas (IRPFM) na declaração.",
+    "afeta": "Folha de pagamento (IRRF), pró-labore e distribuição de lucros dos sócios.",
+    "vigencia": "2026-01-01",
+    "norma": "Lei 15.270/2025",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+    "ferramentas": [
+     "IRRF",
+     "Pró-labore",
+     "Distribuição de lucros"
+    ]
+   },
+   {
+    "id": "sm-inss-2026",
+    "data": "2026-01-09",
+    "categoria": "Trabalhista / Previdência",
+    "nivel": "alto",
+    "titulo": "Salário mínimo de R$ 1.621 e teto do INSS de R$ 8.475,55 em 2026",
+    "resumo": "Salário mínimo de R$ 1.621,00 desde 1º/01/2026 (Decreto 12.797/2025). Teto do INSS de R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13/2026). INSS do MEI: R$ 81,05 (5% do mínimo). As tabelas do Log Contabilite já usam esses valores.",
+    "afeta": "Folha, pró-labore, MEI, rescisões e férias.",
+    "vigencia": "2026-01-01",
+    "norma": "Decreto 12.797/2025; Portaria Interministerial MPS/MF 13/2026",
+    "fonte": "https://www.gov.br/inss/pt-br",
+    "ferramentas": [
+     "INSS",
+     "Folha",
+     "Rescisão"
+    ]
+   },
+   {
+    "id": "rt-2026-teste",
+    "data": "2026-01-01",
+    "categoria": "Reforma Tributária",
+    "nivel": "info",
+    "titulo": "2026 é ano de teste: CBS 0,9% e IBS 0,1% destacados nas notas",
+    "resumo": "Em 2026 a CBS (0,9%) e o IBS (0,1%) são destacados nos documentos fiscais em caráter de teste. Quem cumpre as obrigações acessórias fica dispensado de recolher esses valores, que podem ser compensados com PIS/Cofins.",
+    "afeta": "Emissores de NF-e/NFS-e: conferir o preenchimento dos novos campos (CST e cClassTrib).",
+    "vigencia": "2026-01-01",
+    "norma": "LC 214/2025, arts. 343 a 348",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "ferramentas": [
+     "Conferência de Notas"
+    ]
+   }
+  ]
+ },
+ "assinatura": "yCY9Gb0/widi5T6uExOVOk02Rr/uk+zCLkY1203fanaI1VuLk/mWw/7i18JNxVV5ELeqRORpIX2uGEuwZGkZBg=="
+}
