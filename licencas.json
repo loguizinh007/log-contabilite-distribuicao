@@ -1,6 +1,6 @@
 {
  "dados": {
-  "publicado": "2026-11-28T18:04:25",
+  "publicado": "2026-11-28T18:04:27",
   "politica": {
    "teste_dias": 14,
    "tolerancia_offline_dias": 10,
@@ -67,10 +67,10 @@
     "pedido": ""
    },
    "e03e4a598cf5a4424c81e862e6a02d11": {
-    "status": "suspensa",
+    "status": "ativa",
     "plano": "Equipe",
-    "validade": "2100-01-30",
-    "mensagem": "Assinatura suspensa. Fale com o suporte para regularizar.",
+    "validade": "2026-12-28",
+    "mensagem": "",
     "pedido": ""
    }
   },
@@ -80,5 +80,5 @@
    "site": ""
   }
  },
- "assinatura": "b3RY+8NcnMpVnGXYXa31azjz0ufCyvzYs5k5zIsY9bC80rmC0PoxGGZRhldzqrPmR2YIyApnhMimWCFudjLnDg=="
+ "assinatura": "Ja2bjsRwAUh/rYyekFqVpAZZP0P58amLy4u5Z9BhM03qD78T7KAp8/TpgdGhlwnR6wXotTZApoTSR1GHc4SLDg=="
 }
