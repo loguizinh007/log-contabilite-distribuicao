@@ -1,17 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.2",
-  "publicado": "2026-11-28T10:30:50",
-  "notas": [],
-  "pacote": "pacotes/LogContabilite-1.0.2.zip",
-  "sha256": "7bdd0cc4e60b4ea631299c2c5bc4ca3d125bea5689f9f5f093dbf15a1b5c2068",
-  "tamanho": 663399,
+  "versao": "1.0.3",
+  "publicado": "2026-11-28T11:02:57",
+  "notas": [
+   "Planos novos: Individual (1 computador), Escritório (até 5 computadores em rede) e Equipe (ilimitado + suporte prioritário). Limite de computadores ao mesmo tempo e teste grátis de 14 dias."
+  ],
+  "pacote": "pacotes/LogContabilite-1.0.3.zip",
+  "sha256": "7e629147adc510ab11ed854774362400e8261a0162f4871bc97d0581877e9223",
+  "tamanho": 664046,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "f504d7445aa88e8cfa72b809eb6f325f0be2da35ed3cb812f7fbf46e35ae1eb8",
-  "instalador_tamanho": 698755
+  "instalador_sha256": "15b1fddc311471e453df0822668272faf33ca42a7b9f431508b594bda4291169",
+  "instalador_tamanho": 699464
  },
- "assinatura": "4VMvc+KvbUQhwl3WBuLPFJ7hR3ToLiZ6z0hctaeUVGfdG8qe77ewAIS6Ylci2MhJ2C/NiIT4p1rq2709JHcrAQ=="
+ "assinatura": "GyX6Un6TItdBQsQZQxpvntfm9SdYQURPHTamwUURNIepVjWPeO+8vJT+MCqG2CA1+zq/zTkhDFU4XP0P+d63BA=="
 }

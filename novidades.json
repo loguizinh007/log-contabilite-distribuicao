@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T10:30:50",
+  "publicado": "2026-11-28T11:02:57",
   "itens": [
+   {
+    "versao": "1.0.3",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.3",
+    "itens": [
+     "Planos novos: Individual (1 computador), Escritório (até 5 computadores em rede) e Equipe (ilimitado + suporte prioritário). Limite de computadores ao mesmo tempo e teste grátis de 14 dias."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.2",
     "data": "2026-11-28",
@@ -59,5 +68,5 @@
    }
   ]
  },
- "assinatura": "9dLZ/k8RP9ey2T8iZC1vThJBbkMq7tcSPBKblKQPKcsGHbQZ3IA0aQl60e5gTE5LmAgvTOdBVyY83vYVzz4HAw=="
+ "assinatura": "LmDsYIMNQq2s/Spa3XprjSvTC26Dr0DFY4+kUMYfSIzl/QO8Isg2v2PcteSwokl1WJGwSQWjWmBSUtwFCcMKAw=="
 }
