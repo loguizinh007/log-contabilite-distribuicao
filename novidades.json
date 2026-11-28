@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T11:14:45",
+  "publicado": "2026-11-28T11:34:32",
   "itens": [
+   {
+    "versao": "1.0.5",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.5",
+    "itens": [
+     "Avisos e confirmações agora aparecem numa janela do próprio Logcontability. Entrada por certificado digital mais fácil: escolha o certificado num cartão, veja a validade colorida e arraste o arquivo .pfx."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.4",
     "data": "2026-11-28",
@@ -77,5 +86,5 @@
    }
   ]
  },
- "assinatura": "teNhgvZaX+xpfHYtYD1gKjpow5oSeLdcIKY629UWXDIDCQFZ5myjobbmNuoobCdy4SlMuS5GK00PgmLLuw3CCA=="
+ "assinatura": "W29gDaDf8R4bOHWXm0FXimLrlBnyknKz7lxtTZ0FC+TfgGEXbXgwM8A+zBB5p6Vv/7q9oql3460PzUSxAdyjAA=="
 }

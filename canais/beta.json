@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.4",
-  "publicado": "2026-11-28T11:14:45",
+  "versao": "1.0.5",
+  "publicado": "2026-11-28T11:34:32",
   "notas": [
-   "Visual mais legível: bordas dos campos visíveis, letras maiores, botões mais fáceis de clicar e melhor contraste nos temas claro e escuro. Nada mudou de lugar."
+   "Avisos e confirmações agora aparecem numa janela do próprio Logcontability. Entrada por certificado digital mais fácil: escolha o certificado num cartão, veja a validade colorida e arraste o arquivo .pfx."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.4.zip",
-  "sha256": "926d6c733daa0567745f70987f5db9816992b3a8006ba6a21def9e1089cf8e9a",
-  "tamanho": 664392,
+  "pacote": "pacotes/LogContabilite-1.0.5.zip",
+  "sha256": "a7a5fe4855de761b0ae9a351a9c390b0707ea027c49a611e7bf4735b6982585f",
+  "tamanho": 666658,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "56cbfe2ce3c2ed533f991720d7cab7f05f2e6ba1ea2b770553d09c8dfcab6980",
-  "instalador_tamanho": 699921
+  "instalador_sha256": "c1840c91c7627ffa098355f025b243950649ab52e347448080b3def425b11629",
+  "instalador_tamanho": 702540
  },
- "assinatura": "ryy4NNRwe4J/ciw+H0URT7s2MWYOV0hyz/Uexxusjh+f7phzYZEwA861iLo+iojGmjXGAu5GmIzgLXXYyO6MAg=="
+ "assinatura": "KllanLg/wSKJVNXET1g+iFW6kytqytO6XUYVcI45niKFbLffjT/6IWC1KB7T1nwpNxUHZv9+7LK3aGm5SUF2Cw=="
 }
