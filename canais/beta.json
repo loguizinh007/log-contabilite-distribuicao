@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.3",
-  "publicado": "2026-11-28T11:02:57",
+  "versao": "1.0.4",
+  "publicado": "2026-11-28T11:14:45",
   "notas": [
-   "Planos novos: Individual (1 computador), Escritório (até 5 computadores em rede) e Equipe (ilimitado + suporte prioritário). Limite de computadores ao mesmo tempo e teste grátis de 14 dias."
+   "Visual mais legível: bordas dos campos visíveis, letras maiores, botões mais fáceis de clicar e melhor contraste nos temas claro e escuro. Nada mudou de lugar."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.3.zip",
-  "sha256": "7e629147adc510ab11ed854774362400e8261a0162f4871bc97d0581877e9223",
-  "tamanho": 664046,
+  "pacote": "pacotes/LogContabilite-1.0.4.zip",
+  "sha256": "926d6c733daa0567745f70987f5db9816992b3a8006ba6a21def9e1089cf8e9a",
+  "tamanho": 664392,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "15b1fddc311471e453df0822668272faf33ca42a7b9f431508b594bda4291169",
-  "instalador_tamanho": 699464
+  "instalador_sha256": "56cbfe2ce3c2ed533f991720d7cab7f05f2e6ba1ea2b770553d09c8dfcab6980",
+  "instalador_tamanho": 699921
  },
- "assinatura": "GyX6Un6TItdBQsQZQxpvntfm9SdYQURPHTamwUURNIepVjWPeO+8vJT+MCqG2CA1+zq/zTkhDFU4XP0P+d63BA=="
+ "assinatura": "ryy4NNRwe4J/ciw+H0URT7s2MWYOV0hyz/Uexxusjh+f7phzYZEwA861iLo+iojGmjXGAu5GmIzgLXXYyO6MAg=="
 }
