@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.5",
-  "publicado": "2026-11-28T11:34:32",
+  "versao": "1.0.6",
+  "publicado": "2026-11-28T11:50:21",
   "notas": [
-   "Avisos e confirmações agora aparecem numa janela do próprio Logcontability. Entrada por certificado digital mais fácil: escolha o certificado num cartão, veja a validade colorida e arraste o arquivo .pfx."
+   "Correção: a atualização não trava mais quando o Windows segura uma pasta da versão anterior (erro 'Não consegui trocar os arquivos'). Inclui tudo da 1.0.5."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.5.zip",
-  "sha256": "a7a5fe4855de761b0ae9a351a9c390b0707ea027c49a611e7bf4735b6982585f",
-  "tamanho": 666658,
+  "pacote": "pacotes/LogContabilite-1.0.6.zip",
+  "sha256": "19e584af787b0cc5aff201e246072af8cb959a1cd60570449295cf28ebdd742a",
+  "tamanho": 667187,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "c1840c91c7627ffa098355f025b243950649ab52e347448080b3def425b11629",
-  "instalador_tamanho": 702540
+  "instalador_sha256": "f40d0680a66c50489b9d237cd5016d1d4fd6c6417f9785a976a7918c727aa72d",
+  "instalador_tamanho": 703101
  },
- "assinatura": "/uhy1UVQuRyGCNoXbT5MJ3WpvrG5KE0fNlUKdH9s8oD5XlQyxZgEruFNAWvnsXwZ8Ebf78z1/Z90sS7nMMeFBg=="
+ "assinatura": "O2xzyrYDHjVHnAZMsYGd5/Zr/rxC2YelaEUhfHIggm93Ba8SS3PQ+x76qeYvGacrXX2URD5++uIE2vLH92OfDw=="
 }

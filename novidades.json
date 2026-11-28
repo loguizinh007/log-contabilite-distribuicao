@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T11:34:32",
+  "publicado": "2026-11-28T11:50:21",
   "itens": [
+   {
+    "versao": "1.0.6",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.6",
+    "itens": [
+     "Correção: a atualização não trava mais quando o Windows segura uma pasta da versão anterior (erro 'Não consegui trocar os arquivos'). Inclui tudo da 1.0.5."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.5",
     "data": "2026-11-28",
@@ -86,5 +95,5 @@
    }
   ]
  },
- "assinatura": "W29gDaDf8R4bOHWXm0FXimLrlBnyknKz7lxtTZ0FC+TfgGEXbXgwM8A+zBB5p6Vv/7q9oql3460PzUSxAdyjAA=="
+ "assinatura": "jEJPxcB9anybwJAG8U2AvujaFME23uV8LWzt2O1tRVE2q0anulSEounl8xOPmuATtrzGbyE5Pm6ns4gjnFMEBQ=="
 }
