@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.7",
-  "publicado": "2026-11-28T12:58:08",
+  "versao": "1.0.8",
+  "publicado": "2026-11-28T13:12:27",
   "notas": [
-   "Modelos de documentos com checklist de preenchimento e prévia em folha; PDF e Word com cabeçalho, cláusulas numeradas, assinaturas e paginação; contrato, aditivo e distrato conforme a Resolução CFC 1.590/2020."
+   "Nome Logcontability também no arquivo de diagnóstico do suporte; ajustes internos."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.7.zip",
-  "sha256": "e7135dfeb122377f143fd4b96061677d9c54c4cce9a8d8aba9314670662ee161",
-  "tamanho": 678891,
+  "pacote": "pacotes/LogContabilite-1.0.8.zip",
+  "sha256": "02a963d246f2efca0030cd97b9fce992b71c9a443b3a52f9751bcdd708e26582",
+  "tamanho": 678890,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "d5b0b14065c4a1ff3c1f33f3a5e16b1d3fcbd25ca5411ba5e5bb1f4e0edcb854",
-  "instalador_tamanho": 715199
+  "instalador_sha256": "9563ee0ad5c2103dc269423244b6ed26b2468e5982d7caea746dee1b91e37b4a",
+  "instalador_tamanho": 715156
  },
- "assinatura": "e1D+PIHpwltvKMZb1Iyln50Xg2P0WUvl/fZFfGoArJ6rn+a3Yma4Ki6zKliYO3R4Swd7KJzuOTDFVXXrIqLaDA=="
+ "assinatura": "YLd4GjiheGSex+fw1jV17dQLaz/yBGCsAmj98FgjLcu8UuqWe/MEzd5VUtY+H3P+kKWpTh9WqR5Oz4EvoKQkDA=="
 }

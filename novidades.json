@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T12:58:10",
+  "publicado": "2026-11-28T13:12:27",
   "itens": [
+   {
+    "versao": "1.0.8",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.8",
+    "itens": [
+     "Nome Logcontability também no arquivo de diagnóstico do suporte; ajustes internos."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.7",
     "data": "2026-11-28",
@@ -104,5 +113,5 @@
    }
   ]
  },
- "assinatura": "MWuXSX1IIUqM388/9zl+s3f4JX1hFSCoZHIeYVQdpb8Nylg2RZReR5Cprg5SwntpQFv+uWzMLjmLA2jmGlGJCA=="
+ "assinatura": "BS3j6V8qSFK2gvaftA4ezapc8UeOHVtzlhl6HE4LNrf8Ie6CRCnJj9M4Qnhz8ZyOsfio8O3+A0RiVLlTOF3UDg=="
 }
