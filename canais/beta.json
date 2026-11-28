@@ -1,21 +1,20 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.10",
-  "publicado": "2026-11-28T13:51:53",
+  "versao": "1.0.11",
+  "publicado": "2026-11-28T18:39:19",
   "notas": [
-   "Controle da assinatura em tempo real: mudanças do fornecedor chegam em até 1 minuto",
-   "Cadastro no primeiro acesso com escolha do plano e pedido de assinatura direto pelo programa",
-   "Mais proteção da licença (data do computador e cópia local conferidas)"
+   "Mais rápido com vários computadores na rede: o banco agora usa o modo WAL (quem consulta não trava quem grava).",
+   "A tela Início abre bem mais rápido em escritórios com muitos clientes."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.10.zip",
-  "sha256": "0536ed7f624fcac60720ab2bef8e9481ea582476d4300faf1dc553a7fb73eade",
-  "tamanho": 686756,
+  "pacote": "pacotes/LogContabilite-1.0.11.zip",
+  "sha256": "22bfcff57100e8fdf1694ca35ad1ae1f10591f28dc5959a7cd8e44b4b9eec369",
+  "tamanho": 687351,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "217f4cb833e528593b3c4ce5ef45110cc1e3c713f9ebe40660b07d0ea63df3b9",
-  "instalador_tamanho": 722625
+  "instalador_sha256": "4e5fdc6460e6b0b8d20f2f95240a3b0bed88c1c4570be479da54ca70f4d198ae",
+  "instalador_tamanho": 723367
  },
- "assinatura": "Wy7mkSMSkblKXlMIE4sH0Xy0kgG1/xjkSRYNnx+s0wZ9aN1vsxp6FnDFJvFxy1e0BnJ0AhbeKBcoJSxOuu+qCg=="
+ "assinatura": "9aLZgMYYKJG7KNYp0noCHEGXUZm0ZwnJz3u9cjs2wxe7Hn9gMRlEgeushXQUBEACQmNlphGrLo0OV7Lpi6LrDg=="
 }

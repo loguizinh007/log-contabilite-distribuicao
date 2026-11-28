@@ -1,7 +1,17 @@
 {
  "dados": {
-  "publicado": "2026-11-28T13:51:53",
+  "publicado": "2026-11-28T18:39:36",
   "itens": [
+   {
+    "versao": "1.0.11",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.11",
+    "itens": [
+     "Mais rápido com vários computadores na rede: o banco agora usa o modo WAL (quem consulta não trava quem grava).",
+     "A tela Início abre bem mais rápido em escritórios com muitos clientes."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.10",
     "data": "2026-11-28",
@@ -133,5 +143,5 @@
    }
   ]
  },
- "assinatura": "Aqix37AyERSGxsqqv2DMh6mJS57RqvEDJaDMjKpUbKWg2VD+UyIjcCpKoHqxT1iucppK+2Wp5pehnocwb3lfCg=="
+ "assinatura": "KIxJmqCFQtWvS4edT+ap4OLbJSi9BHWpMla7pQEgPx+sgR6NK1Zyq8xXBeSs0JgxW5oIt8nPoRFVF4OGufyKDg=="
 }
