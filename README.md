@@ -1,6 +1,6 @@
-# Log Contabilite — distribuição
+# Logcontability — distribuição
 
-Este repositório guarda **apenas arquivos assinados digitalmente** pelo desenvolvedor do Log Contabilite:
+Este repositório guarda **apenas arquivos assinados digitalmente** pelo desenvolvedor do Logcontability:
 versões do programa, novidades, mudanças tributárias, comunicados e a situação das assinaturas
 (sem nomes: só códigos de instalação em hash).
 
