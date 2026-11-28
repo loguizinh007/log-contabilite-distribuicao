@@ -1,6 +1,6 @@
 {
  "dados": {
-  "publicado": "2026-11-28T09:19:31",
+  "publicado": "2026-11-28T09:28:18",
   "politica": {
    "teste_dias": 15,
    "tolerancia_offline_dias": 10,
@@ -33,12 +33,19 @@
     "ia": true
    }
   },
-  "licencas": {},
+  "licencas": {
+   "e03e4a598cf5a4424c81e862e6a02d11": {
+    "status": "ativa",
+    "plano": "Equipe",
+    "validade": "2099-12-31",
+    "mensagem": ""
+   }
+  },
   "contato": {
    "whatsapp": "",
    "email": "",
    "site": ""
   }
  },
- "assinatura": "OlaqAjgeLewYfCJN4lmUpyr9uIMAfcSWLosdg48Yvj8k0CbSbwo2Aqk6ieNMRio5bNsUeAvyFP1obspGPMLXAQ=="
+ "assinatura": "cPotnEapqAHK3Adg6ae2EvYJAEJhFyhZhts/oXxGpWrdK/ZR8goFWYMI5ZoiGTeQTAsfsXj0T3u2RIoFGS8bAg=="
 }
