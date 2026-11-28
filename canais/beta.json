@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.6",
-  "publicado": "2026-11-28T11:50:21",
+  "versao": "1.0.7",
+  "publicado": "2026-11-28T12:58:08",
   "notas": [
-   "Correção: a atualização não trava mais quando o Windows segura uma pasta da versão anterior (erro 'Não consegui trocar os arquivos'). Inclui tudo da 1.0.5."
+   "Modelos de documentos com checklist de preenchimento e prévia em folha; PDF e Word com cabeçalho, cláusulas numeradas, assinaturas e paginação; contrato, aditivo e distrato conforme a Resolução CFC 1.590/2020."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.6.zip",
-  "sha256": "19e584af787b0cc5aff201e246072af8cb959a1cd60570449295cf28ebdd742a",
-  "tamanho": 667187,
+  "pacote": "pacotes/LogContabilite-1.0.7.zip",
+  "sha256": "e7135dfeb122377f143fd4b96061677d9c54c4cce9a8d8aba9314670662ee161",
+  "tamanho": 678891,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "f40d0680a66c50489b9d237cd5016d1d4fd6c6417f9785a976a7918c727aa72d",
-  "instalador_tamanho": 703101
+  "instalador_sha256": "d5b0b14065c4a1ff3c1f33f3a5e16b1d3fcbd25ca5411ba5e5bb1f4e0edcb854",
+  "instalador_tamanho": 715199
  },
- "assinatura": "MN05Wf7+0dq0WVhOgPYmQ/35JZe2fBptOPICHKhPkrRj3WbELD5KwZ5z+J9cOvCIUeDJCOfBcnCx5nJHJ+kqAQ=="
+ "assinatura": "e1D+PIHpwltvKMZb1Iyln50Xg2P0WUvl/fZFfGoArJ6rn+a3Yma4Ki6zKliYO3R4Swd7KJzuOTDFVXXrIqLaDA=="
 }

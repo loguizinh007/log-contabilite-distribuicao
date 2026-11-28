@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T11:50:21",
+  "publicado": "2026-11-28T12:58:10",
   "itens": [
+   {
+    "versao": "1.0.7",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.7",
+    "itens": [
+     "Modelos de documentos com checklist de preenchimento e prévia em folha; PDF e Word com cabeçalho, cláusulas numeradas, assinaturas e paginação; contrato, aditivo e distrato conforme a Resolução CFC 1.590/2020."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.6",
     "data": "2026-11-28",
@@ -95,5 +104,5 @@
    }
   ]
  },
- "assinatura": "jEJPxcB9anybwJAG8U2AvujaFME23uV8LWzt2O1tRVE2q0anulSEounl8xOPmuATtrzGbyE5Pm6ns4gjnFMEBQ=="
+ "assinatura": "MWuXSX1IIUqM388/9zl+s3f4JX1hFSCoZHIeYVQdpb8Nylg2RZReR5Cprg5SwntpQFv+uWzMLjmLA2jmGlGJCA=="
 }
