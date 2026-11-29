@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T23:29:39",
+  "publicado": "2026-11-28T23:49:24",
   "itens": [
+   {
+    "versao": "1.0.14",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.14",
+    "itens": [
+     "Indique um colega: na aba Assinatura há o seu código de indicação e o convite pronto para WhatsApp. Quando o colega assinar, você ganha 30 dias grátis, sem limite de indicações. Novo campo opcional de código de indicação no primeiro acesso."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.13",
     "data": "2026-11-28",
@@ -162,5 +171,5 @@
    }
   ]
  },
- "assinatura": "5RVXz/ON/d8h0woUQvGTFYQNHOisTz2ZsjLsNhD2EgfS9j+QaP1SBJvbGSkNxNxVQijMgp9P8JcqKGJj91b4AA=="
+ "assinatura": "VAx66CaaWXKrwiPGz//fetNqNm/AWhXpJzRAN4aQ//z5UHT1tWuKCo4qleZFJNCVMFsoINr0blxLBympVlUYAQ=="
 }

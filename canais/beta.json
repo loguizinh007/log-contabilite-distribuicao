@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.13",
-  "publicado": "2026-11-28T23:29:26",
+  "versao": "1.0.14",
+  "publicado": "2026-11-28T23:49:12",
   "notas": [
-   "Conferência de Notas agora lê NFS-e (padrão nacional) e CT-e; passo a passo de primeiros passos no Início; 15 tipos de serviço organizados por área, com checklists revisados e botão para puxar checklist pronto; agenda atualizada (fim da DIRF, 13º/ECD/ECF antecipam)."
+   "Indique um colega: na aba Assinatura há o seu código de indicação e o convite pronto para WhatsApp. Quando o colega assinar, você ganha 30 dias grátis, sem limite de indicações. Novo campo opcional de código de indicação no primeiro acesso."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.13.zip",
-  "sha256": "369ad9fc5928daca7415550e0fa38c64d01841db1e09bd64218e36835e158304",
-  "tamanho": 700134,
+  "pacote": "pacotes/LogContabilite-1.0.14.zip",
+  "sha256": "f648a632934a8d48b75477ec1ba2ae1553c1c2855794957a4d23ee965eabf96b",
+  "tamanho": 701393,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "9e4e617fc48c5ec154a7566de4af23a3db0e7f92a6cae7884ae9fdc087eaee92",
-  "instalador_tamanho": 736499
+  "instalador_sha256": "0ca0fd9c403821f2b04ce3e07be71f9d538b5b6f08924c7bfd212b7eb5bb5a70",
+  "instalador_tamanho": 737991
  },
- "assinatura": "jt9J33Y54Xox6wmqUT/GOBMg9tFWollH4joPt3qhOAz3dTwwwoWHmahxu1eTz66szW5bH7S73KLYgMVrLidXAA=="
+ "assinatura": "RfQT7KOi6B8Oj0XYClZNDrd3AcsrOHPrETzSbsRlZbQfL6LHjcLqi4Qa9erORgXUqQEh8xwIi6ldTRSfvW8LDw=="
 }
