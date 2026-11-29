@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.17",
-  "publicado": "2026-11-29T10:10:21",
+  "versao": "1.0.18",
+  "publicado": "2026-11-29T10:16:28",
   "notas": [
-   "Modelos de documentos com 3 estilos à escolha (Clássico, Moderno e Minimalista), todos editáveis, com prévia na hora e exportação em PDF e Word. Contratos reescritos no padrão formal. Agora dá para excluir os clientes de exemplo da carteira. A legenda do relatório em Excel passa a mostrar só as situações que realmente ocorreram nas notas."
+   "Avisos de direitos autorais e de licença de uso proprietária do programa. Sem mudança no funcionamento para quem usa."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.17.zip",
-  "sha256": "6bd7a84631dd5b7ac1c172fb269e4ea19d6fcf8d0a6f0162ff1b49775528d0f8",
-  "tamanho": 8921243,
+  "pacote": "pacotes/LogContabilite-1.0.18.zip",
+  "sha256": "147e4397dc31fb3a4e0f20b0888cccb6292155e302aff10347ad1d6f39d44310",
+  "tamanho": 8922100,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "238622a7c1d07df584f8a14b097f0dd5df1228134160592b8892f52fb47542e0",
-  "instalador_tamanho": 9217643
+  "instalador_sha256": "a0983faaa5aa71d65c2e2511c17069920446517234567aaafcca7719bcc29aee",
+  "instalador_tamanho": 9218534
  },
- "assinatura": "OkrHkWQadn4rCIvh9sBid7DA2B8IO7jtpQcEY7zqfAI8QRO1bsRMxD5i6QDEYGsHfd1T+e/C034yJBKhaZvABQ=="
+ "assinatura": "sGKDRMTy7ZbiRXOdOiOhkOTiWuhAf9pcDSFEvPXcedAb98+QQi6FC8n4bOW4rtFrIZpqvD50CTfKuZjFBPDNCQ=="
 }
