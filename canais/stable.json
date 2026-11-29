@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.18",
-  "publicado": "2026-11-29T10:16:28",
+  "versao": "1.0.19",
+  "publicado": "2026-11-29T10:53:27",
   "notas": [
-   "Avisos de direitos autorais e de licença de uso proprietária do programa. Sem mudança no funcionamento para quem usa."
+   "Na tela de Assinatura, o período de teste agora mostra a data de início e a data de término, além dos dias restantes."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.18.zip",
-  "sha256": "147e4397dc31fb3a4e0f20b0888cccb6292155e302aff10347ad1d6f39d44310",
-  "tamanho": 8922100,
+  "pacote": "pacotes/LogContabilite-1.0.19.zip",
+  "sha256": "dba98eba4bbf7690f1219afab895d7773e71f25555e35cce4ab8ac8cc4ef96a8",
+  "tamanho": 8923973,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "a0983faaa5aa71d65c2e2511c17069920446517234567aaafcca7719bcc29aee",
-  "instalador_tamanho": 9218534
+  "instalador_sha256": "bac002cf4170f486493a0f3aca4b284b102c147e570232f54f61b33c8f306534",
+  "instalador_tamanho": 9220077
  },
- "assinatura": "sGKDRMTy7ZbiRXOdOiOhkOTiWuhAf9pcDSFEvPXcedAb98+QQi6FC8n4bOW4rtFrIZpqvD50CTfKuZjFBPDNCQ=="
+ "assinatura": "5KEbUnC0GznKAT5Qye5nwZts3s++D5Au9eHGOTgQiQ5yolB27C2zyVKyDgZrrhDEkawPrPPO5JTazYMnxdvCDQ=="
 }
