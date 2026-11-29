@@ -1,19 +1,19 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.14",
-  "publicado": "2026-11-28T23:49:12",
+  "versao": "1.0.15",
+  "publicado": "2026-11-29T00:28:18",
   "notas": [
-   "Indique um colega: na aba Assinatura há o seu código de indicação e o convite pronto para WhatsApp. Quando o colega assinar, você ganha 30 dias grátis, sem limite de indicações. Novo campo opcional de código de indicação no primeiro acesso."
+   "Mais segurança: o programa agora é entregue compilado e protegido contra cópia."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.14.zip",
-  "sha256": "f648a632934a8d48b75477ec1ba2ae1553c1c2855794957a4d23ee965eabf96b",
-  "tamanho": 701393,
+  "pacote": "pacotes/LogContabilite-1.0.15.zip",
+  "sha256": "54f87054f7b5d8b076f12e4fd8d82cb64b050990bd5d1ac1ebbd875ab774bd62",
+  "tamanho": 8913119,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "0ca0fd9c403821f2b04ce3e07be71f9d538b5b6f08924c7bfd212b7eb5bb5a70",
-  "instalador_tamanho": 737991
+  "instalador_sha256": "bd8f13974176d6a6ebc32d48e191340571efc1aff3bc218dd812c8add3b05412",
+  "instalador_tamanho": 9208499
  },
- "assinatura": "SuOi2Kd7TOxM6MZy+chv9krDowau2l16mGBsFexYVTmSlAixBh3BO2z3mkOBx6CbHM0RTCTj7HBeuENT9RWBDw=="
+ "assinatura": "frEs3l33Q3Av0EOZLgEOuWG6R94g4Rye7OfFkqXJP1wpDNDm5/4pbhlcy8Wy4Jy5vimAFY7TiNk5NOS38bzjAg=="
 }

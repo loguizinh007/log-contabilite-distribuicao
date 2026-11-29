@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T23:49:24",
+  "publicado": "2026-11-29T00:28:41",
   "itens": [
+   {
+    "versao": "1.0.15",
+    "data": "2026-11-29",
+    "titulo": "Versão 1.0.15",
+    "itens": [
+     "Mais segurança: o programa agora é entregue compilado e protegido contra cópia."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.14",
     "data": "2026-11-28",
@@ -171,5 +180,5 @@
    }
   ]
  },
- "assinatura": "VAx66CaaWXKrwiPGz//fetNqNm/AWhXpJzRAN4aQ//z5UHT1tWuKCo4qleZFJNCVMFsoINr0blxLBympVlUYAQ=="
+ "assinatura": "ND8wK5I8vxpvk6rpJVQSvOCAMeiaWtc23XFSk2R6I/2VFhcIdU+xdzutNoB3TYfSHL5v254KKKcNhQPURHOECw=="
 }
