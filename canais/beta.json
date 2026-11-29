@@ -1,19 +1,20 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.19",
-  "publicado": "2026-11-29T10:53:27",
+  "versao": "1.0.20",
+  "publicado": "2026-11-29T13:43:32",
   "notas": [
-   "Na tela de Assinatura, o período de teste agora mostra a data de início e a data de término, além dos dias restantes."
+   "Nova Captura automática em Rotinas automáticas: busca as NF-e emitidas contra o cliente direto na Receita (SEFAZ), usando o certificado digital A1 dele.",
+   "O certificado e a senha ficam guardados cifrados neste computador (DPAPI do Windows); as notas capturadas são salvas em pasta e passam pela leitura da Conferência."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.19.zip",
-  "sha256": "dba98eba4bbf7690f1219afab895d7773e71f25555e35cce4ab8ac8cc4ef96a8",
-  "tamanho": 8923973,
+  "pacote": "pacotes/LogContabilite-1.0.20.zip",
+  "sha256": "1aa54ab83b75cdccc1a15a46bb7ad85dc731a97b46eda897a27b28c1852bf8f2",
+  "tamanho": 9170012,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "bac002cf4170f486493a0f3aca4b284b102c147e570232f54f61b33c8f306534",
-  "instalador_tamanho": 9220077
+  "instalador_sha256": "1f8ee1cef3ac65a5224b192d17c62e9ad855a94ddc9203af91434f1231bc84df",
+  "instalador_tamanho": 9473778
  },
- "assinatura": "4mGpj8ndNcKIfEOuJcbBLyClVVvqxWPrYq/VDm0rNaJVTpGuYcpg1s5t1cZBa+uEhntNuxPvCkahdWjwrTaWDg=="
+ "assinatura": "9BoI0Rv+z5TrWfK6UM783oON506eQQaYdHkqbODOAdB2ygQuDAdFWe8VEcCGEJNReHxPsD57Rh02xskor/5/Ag=="
 }

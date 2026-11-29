@@ -1,7 +1,17 @@
 {
  "dados": {
-  "publicado": "2026-11-29T10:53:39",
+  "publicado": "2026-11-29T13:43:44",
   "itens": [
+   {
+    "versao": "1.0.20",
+    "data": "2026-11-29",
+    "titulo": "Captura automática de notas pela SEFAZ",
+    "itens": [
+     "Nova Captura automática em Rotinas automáticas: busca as NF-e emitidas contra o cliente direto na Receita (SEFAZ), usando o certificado digital A1 dele.",
+     "O certificado e a senha ficam guardados cifrados neste computador (DPAPI do Windows); as notas capturadas são salvas em pasta e passam pela leitura da Conferência."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.19",
     "data": "2026-11-29",
@@ -216,5 +226,5 @@
    }
   ]
  },
- "assinatura": "C9FUuCPH1Nx2fhVTfizTQZSdHWbvGNZ7/7ObwZFp4dikg2cMZSdynJURByAXLGGaIICCH2dGUhDuWt+bT6vIDw=="
+ "assinatura": "xg+y5/INMgFO2n8vM9DyfGPC56Ksa8o3sLaSzMIjhzXXmw0jNXy2RfsCUn78vWyjrQnGO0yDHNOtG0GSGp7SDw=="
 }
