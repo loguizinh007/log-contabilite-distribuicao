@@ -1,7 +1,17 @@
 {
  "dados": {
-  "publicado": "2026-11-28T18:39:36",
+  "publicado": "2026-11-28T22:25:58",
   "itens": [
+   {
+    "versao": "1.0.12",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.12",
+    "itens": [
+     "A tela de Assinatura se atualiza sozinha quando a assinatura é liberada ou alterada.",
+     "Quando acontece um erro inesperado, o suporte é avisado na hora para corrigir rápido (só o tipo do erro e a linha do programa, sem dados do escritório; dá para desligar em Suporte)."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.11",
     "data": "2026-11-28",
@@ -143,5 +153,5 @@
    }
   ]
  },
- "assinatura": "KIxJmqCFQtWvS4edT+ap4OLbJSi9BHWpMla7pQEgPx+sgR6NK1Zyq8xXBeSs0JgxW5oIt8nPoRFVF4OGufyKDg=="
+ "assinatura": "Fdh2gfq6Q9W6lBWnS5vl7vt0ODsY5MM7jP2o0fG04k2zL2wj7b+YCk6Ef4Va1Vg4TcXoM3HlfXzNk47JhCpmDQ=="
 }

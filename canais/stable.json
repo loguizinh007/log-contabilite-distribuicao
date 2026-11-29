@@ -1,20 +1,20 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.11",
-  "publicado": "2026-11-28T18:39:19",
+  "versao": "1.0.12",
+  "publicado": "2026-11-28T22:25:35",
   "notas": [
-   "Mais rápido com vários computadores na rede: o banco agora usa o modo WAL (quem consulta não trava quem grava).",
-   "A tela Início abre bem mais rápido em escritórios com muitos clientes."
+   "A tela de Assinatura se atualiza sozinha quando a assinatura é liberada ou alterada.",
+   "Quando acontece um erro inesperado, o suporte é avisado na hora para corrigir rápido (só o tipo do erro e a linha do programa, sem dados do escritório; dá para desligar em Suporte)."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.11.zip",
-  "sha256": "22bfcff57100e8fdf1694ca35ad1ae1f10591f28dc5959a7cd8e44b4b9eec369",
-  "tamanho": 687351,
+  "pacote": "pacotes/LogContabilite-1.0.12.zip",
+  "sha256": "9a3b39a440312d901d2568b617737895c8840f4beea5c630f3f1bd3fba4de21e",
+  "tamanho": 688550,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "4e5fdc6460e6b0b8d20f2f95240a3b0bed88c1c4570be479da54ca70f4d198ae",
-  "instalador_tamanho": 723367
+  "instalador_sha256": "d97a80653fd18878547f344f4b4b365b971cee736349f28d6ed9530fa37a1070",
+  "instalador_tamanho": 724723
  },
- "assinatura": "SqmWvWNvTiL1nqNgkZ4gmr41XJQwF2mLcMpcx4phQvbmSf/aCthn6P67tiQGjnELLwz98OFtSrntXReE2mM+Cw=="
+ "assinatura": "zHVJSxryMckOV80HNG/HNC2V91E2iTd/kaIq7MpYgXm+sKChHr6xqRUctfMRHBMVrd2ETFNob5aMugGUZV6WCQ=="
 }
