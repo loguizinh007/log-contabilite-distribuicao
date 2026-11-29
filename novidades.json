@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-29T08:46:55",
+  "publicado": "2026-11-29T10:10:42",
   "itens": [
+   {
+    "versao": "1.0.17",
+    "data": "2026-11-29",
+    "titulo": "Versão 1.0.17",
+    "itens": [
+     "Modelos de documentos com 3 estilos à escolha (Clássico, Moderno e Minimalista), todos editáveis, com prévia na hora e exportação em PDF e Word. Contratos reescritos no padrão formal. Agora dá para excluir os clientes de exemplo da carteira. A legenda do relatório em Excel passa a mostrar só as situações que realmente ocorreram nas notas."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.16",
     "data": "2026-11-29",
@@ -189,5 +198,5 @@
    }
   ]
  },
- "assinatura": "fRs+VXGOpPE1ZdKHOq3oBN/gky10nv2FWkvh9u6VWFYLAtP2xi+5nfmmoAOgVV4ZirAsSh7ohcx1ZZWMpqGfAQ=="
+ "assinatura": "7+J4wgI+TaKKKVg7Su/xlFwsChQ1sJqWz6vABT3OrOXvkfu4rt/ep8SOFdVAz95g8T6KobSPHw9FVL3AmHZBAw=="
 }
