@@ -1,20 +1,19 @@
 {
  "dados": {
   "canal": "stable",
-  "versao": "1.0.12",
-  "publicado": "2026-11-28T22:25:35",
+  "versao": "1.0.13",
+  "publicado": "2026-11-28T23:29:26",
   "notas": [
-   "A tela de Assinatura se atualiza sozinha quando a assinatura é liberada ou alterada.",
-   "Quando acontece um erro inesperado, o suporte é avisado na hora para corrigir rápido (só o tipo do erro e a linha do programa, sem dados do escritório; dá para desligar em Suporte)."
+   "Conferência de Notas agora lê NFS-e (padrão nacional) e CT-e; passo a passo de primeiros passos no Início; 15 tipos de serviço organizados por área, com checklists revisados e botão para puxar checklist pronto; agenda atualizada (fim da DIRF, 13º/ECD/ECF antecipam)."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.12.zip",
-  "sha256": "9a3b39a440312d901d2568b617737895c8840f4beea5c630f3f1bd3fba4de21e",
-  "tamanho": 688550,
+  "pacote": "pacotes/LogContabilite-1.0.13.zip",
+  "sha256": "369ad9fc5928daca7415550e0fa38c64d01841db1e09bd64218e36835e158304",
+  "tamanho": 700134,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "d97a80653fd18878547f344f4b4b365b971cee736349f28d6ed9530fa37a1070",
-  "instalador_tamanho": 724723
+  "instalador_sha256": "9e4e617fc48c5ec154a7566de4af23a3db0e7f92a6cae7884ae9fdc087eaee92",
+  "instalador_tamanho": 736499
  },
- "assinatura": "zHVJSxryMckOV80HNG/HNC2V91E2iTd/kaIq7MpYgXm+sKChHr6xqRUctfMRHBMVrd2ETFNob5aMugGUZV6WCQ=="
+ "assinatura": "JiLvX+hZTLvE5fKKULrgYn9u/0uwDKUeiWpc54eu21eov1cW4be3F30IfBa7ncqZMy8VG+g6JfbUAAUv2naSAw=="
 }

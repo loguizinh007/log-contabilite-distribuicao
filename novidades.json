@@ -1,7 +1,16 @@
 {
  "dados": {
-  "publicado": "2026-11-28T22:25:58",
+  "publicado": "2026-11-28T23:29:39",
   "itens": [
+   {
+    "versao": "1.0.13",
+    "data": "2026-11-28",
+    "titulo": "Versão 1.0.13",
+    "itens": [
+     "Conferência de Notas agora lê NFS-e (padrão nacional) e CT-e; passo a passo de primeiros passos no Início; 15 tipos de serviço organizados por área, com checklists revisados e botão para puxar checklist pronto; agenda atualizada (fim da DIRF, 13º/ECD/ECF antecipam)."
+    ],
+    "canal": "stable"
+   },
    {
     "versao": "1.0.12",
     "data": "2026-11-28",
@@ -153,5 +162,5 @@
    }
   ]
  },
- "assinatura": "Fdh2gfq6Q9W6lBWnS5vl7vt0ODsY5MM7jP2o0fG04k2zL2wj7b+YCk6Ef4Va1Vg4TcXoM3HlfXzNk47JhCpmDQ=="
+ "assinatura": "5RVXz/ON/d8h0woUQvGTFYQNHOisTz2ZsjLsNhD2EgfS9j+QaP1SBJvbGSkNxNxVQijMgp9P8JcqKGJj91b4AA=="
 }
