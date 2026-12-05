@@ -1,7 +1,62 @@
 {
  "dados": {
-  "publicado": "2026-11-28T10:05:39",
+  "publicado": "2026-12-05T14:14:57",
   "itens": [
+   {
+    "id": "rt-aliquota-ref-2027",
+    "data": "2026-12-05",
+    "categoria": "Reforma Tributária",
+    "nivel": "alto",
+    "titulo": "CBS 2027: Senado tem até 15/12 para fixar a alíquota de referência (TCU calculou 11,35%)",
+    "resumo": "O TCU calculou a alíquota de referência da CBS para 2027 em 11,3468%. Cabe ao Senado fixá-la por resolução até 15/12/2026, e a MP 1.399/2026 prevê reduzir esse percentual pela arrecadação estimada do Imposto Seletivo. Até a resolução, o número é estimativa: o Simulador do Logcontability segue com estimativas marcadas “conferir”.",
+    "afeta": "Simulações de carga de 2027, precificação e contratos de longo prazo.",
+    "vigencia": "",
+    "prazo": "2026-12-15",
+    "norma": "LC 214/2025 (alíquotas de referência); MP 1.399/2026",
+    "fonte": "https://www12.senado.leg.br/ifi/pdf/nt62_nov2026_cbs.pdf",
+    "ferramentas": [
+     "Simulador de Impacto"
+    ],
+    "conferir": true
+   },
+   {
+    "id": "coop-opcao-1512",
+    "data": "2026-12-03",
+    "categoria": "Reforma Tributária",
+    "nivel": "medio",
+    "titulo": "Cooperativas: prazo para optar pelo regime específico do IBS/CBS prorrogado até 15/12/2026",
+    "resumo": "Por decisão judicial, a Receita Federal e o Comitê Gestor do IBS prorrogaram até 15/12/2026 o prazo para as cooperativas fazerem a opção pelo regime específico do IBS e da CBS.",
+    "afeta": "Clientes cooperativas.",
+    "vigencia": "",
+    "prazo": "2026-12-15",
+    "norma": "Comunicado RFB/CGIBS (decisão judicial)",
+    "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+   },
+   {
+    "id": "pgdas-receitas-anteriores",
+    "data": "2026-12-03",
+    "categoria": "Simples Nacional",
+    "nivel": "info",
+    "titulo": "PGDAS-D: módulo de Receitas Anteriores entra em produção",
+    "resumo": "A Receita colocou em produção o módulo de Receitas Anteriores do PGDAS-D. Ele reúne as receitas de períodos anteriores à opção pelo Simples Nacional e ajuda a definir a alíquota efetiva das empresas optantes.",
+    "afeta": "Clientes que entraram no Simples Nacional e já faturavam antes da opção (cálculo do RBT12).",
+    "vigencia": "2026-12-03",
+    "norma": "Comunicado da Receita Federal",
+    "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+   },
+   {
+    "id": "dec-13194",
+    "data": "2026-12-02",
+    "categoria": "Reforma Tributária",
+    "nivel": "medio",
+    "titulo": "Regulamentos da CBS e do IBS ajustados (Decreto 13.194/2026 e Resolução CGIBS 23/2026)",
+    "resumo": "A Fazenda e o Comitê Gestor do IBS ajustaram os regulamentos da CBS e do IBS: regras do produtor rural e do produtor rural integrado, “torna” em permutas imobiliárias, redutor de ajuste e recálculo dos tributos em determinadas operações. Vale desde 02/12/2026, exceto a nova incidência na importação de bem material por indústria habilitada, que vale a partir de 01/01/2027.",
+    "afeta": "Clientes produtores rurais, quem faz permuta ou outras operações com imóveis e indústrias importadoras.",
+    "vigencia": "2026-12-02",
+    "norma": "Decreto nº 13.194/2026; Resolução CGIBS nº 23/2026",
+    "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+    "conferir": true
+   },
    {
     "id": "rt-2027-cbs",
     "data": "2026-11-27",
@@ -17,19 +72,6 @@
      "Simulador de Impacto",
      "Reforma Tributária"
     ]
-   },
-   {
-    "id": "rt-aliquota-ref",
-    "data": "2026-11-27",
-    "categoria": "Reforma Tributária",
-    "nivel": "medio",
-    "titulo": "Alíquota de referência da CBS ainda depende de resolução do Senado",
-    "resumo": "O Senado deve fixar as alíquotas de referência por resolução. Estudos (IFI/Senado, nov/2026) projetam a CBS em torno de 11,3%; é projeção, não regra. O Logcontability usa estimativas marcadas “conferir” até a publicação oficial.",
-    "afeta": "Simulações de carga 2027+ e precificação.",
-    "vigencia": "",
-    "norma": "LC 214/2025 (alíquotas de referência)",
-    "fonte": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-    "conferir": true
    },
    {
     "id": "sn-cgsn-196",
@@ -73,6 +115,22 @@
     "conferir": true
    },
    {
+    "id": "is-mp1399",
+    "data": "2026-11-04",
+    "categoria": "Reforma Tributária",
+    "nivel": "alto",
+    "titulo": "Imposto Seletivo: MP 1.399/2026 define as alíquotas de 2027",
+    "resumo": "A Medida Provisória 1.399, de 04/11/2026, fixa as alíquotas do Imposto Seletivo (IS) para 2027, com implantação gradual e cobrança a partir de fevereiro de 2027, sobre produtos como cigarros, bebidas alcoólicas e açucaradas e veículos. A arrecadação estimada do IS reduz a alíquota de referência da CBS de 2027. A MP ainda precisa ser aprovada pelo Congresso (comissão mista instalada em 02/12/2026).",
+    "afeta": "Fabricantes, importadores e revendedores de produtos sujeitos ao IS: revisar preços e cadastro dos produtos.",
+    "vigencia": "",
+    "norma": "Medida Provisória nº 1.399/2026",
+    "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027",
+    "ferramentas": [
+     "Simulador de Impacto"
+    ],
+    "conferir": true
+   },
+   {
     "id": "lc224-presumido",
     "data": "2026-04-01",
     "categoria": "IRPJ/CSLL",
@@ -88,23 +146,6 @@
      "Comparador de regimes"
     ],
     "conferir": true
-   },
-   {
-    "id": "irpf-15270",
-    "data": "2026-01-01",
-    "categoria": "IRPF / Folha",
-    "nivel": "alto",
-    "titulo": "IRPF: isenção até R$ 5.000 por mês e retenção de 10% sobre dividendos altos",
-    "resumo": "A Lei 15.270/2025 isenta do IR quem ganha até R$ 5.000/mês desde janeiro de 2026, com redução gradual até R$ 7.350. Também criou a retenção de 10% na fonte sobre lucros e dividendos acima de R$ 50 mil por mês pagos pela mesma empresa à mesma pessoa física e a tributação mínima de altas rendas (IRPFM) na declaração.",
-    "afeta": "Folha de pagamento (IRRF), pró-labore e distribuição de lucros dos sócios.",
-    "vigencia": "2026-01-01",
-    "norma": "Lei 15.270/2025",
-    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
-    "ferramentas": [
-     "IRRF",
-     "Pró-labore",
-     "Distribuição de lucros"
-    ]
    },
    {
     "id": "sm-inss-2026",
@@ -124,6 +165,23 @@
     ]
    },
    {
+    "id": "irpf-15270",
+    "data": "2026-01-01",
+    "categoria": "IRPF / Folha",
+    "nivel": "alto",
+    "titulo": "IRPF: isenção até R$ 5.000 por mês e retenção de 10% sobre dividendos altos",
+    "resumo": "A Lei 15.270/2025 isenta do IR quem ganha até R$ 5.000/mês desde janeiro de 2026, com redução gradual até R$ 7.350. Também criou a retenção de 10% na fonte sobre lucros e dividendos acima de R$ 50 mil por mês pagos pela mesma empresa à mesma pessoa física e a tributação mínima de altas rendas (IRPFM) na declaração.",
+    "afeta": "Folha de pagamento (IRRF), pró-labore e distribuição de lucros dos sócios.",
+    "vigencia": "2026-01-01",
+    "norma": "Lei 15.270/2025",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+    "ferramentas": [
+     "IRRF",
+     "Pró-labore",
+     "Distribuição de lucros"
+    ]
+   },
+   {
     "id": "rt-2026-teste",
     "data": "2026-01-01",
     "categoria": "Reforma Tributária",
@@ -140,5 +198,5 @@
    }
   ]
  },
- "assinatura": "KaEO1nK/2wrZdXjLBKU1CT9Q5GjICm7CAnrVmqeZtEJ/edO69w141n9/wQYwShheFg8WzjS0GyCw0aqQdiNaAA=="
+ "assinatura": "gh2nvhliFnsANRUiYefsPCDnn7wioB16W2R8ASTDkcR3CHPK348qw6j5pGycZzcVRsBnFjXl7Rkozu8DsUaVCA=="
 }
