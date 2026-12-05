@@ -1,20 +1,21 @@
 {
  "dados": {
   "canal": "beta",
-  "versao": "1.0.20",
-  "publicado": "2026-11-29T13:43:32",
+  "versao": "1.0.21",
+  "publicado": "2026-12-05T14:13:47",
   "notas": [
-   "Nova Captura automática em Rotinas automáticas: busca as NF-e emitidas contra o cliente direto na Receita (SEFAZ), usando o certificado digital A1 dele.",
-   "O certificado e a senha ficam guardados cifrados neste computador (DPAPI do Windows); as notas capturadas são salvas em pasta e passam pela leitura da Conferência."
+   "O painel inicial agora mostra as novidades do servidor e as notícias oficiais da Receita Federal, atualizadas sozinhas a cada poucas horas, com link para a fonte.",
+   "Nova aba Receita Federal na tela Novidades, só com o que interessa ao contador.",
+   "Mudanças tributárias: Imposto Seletivo (MP 1.399/2026), ajustes nos regulamentos da CBS/IBS, prazo das cooperativas e alíquota de referência da CBS 2027."
   ],
-  "pacote": "pacotes/LogContabilite-1.0.20.zip",
-  "sha256": "1aa54ab83b75cdccc1a15a46bb7ad85dc731a97b46eda897a27b28c1852bf8f2",
-  "tamanho": 9170012,
+  "pacote": "pacotes/LogContabilite-1.0.21.zip",
+  "sha256": "2e63e1c1f6278d629cf16eaf78cde1352e801053b6c678fe5c70d5780edbd08b",
+  "tamanho": 9358452,
   "obrigatoria": false,
   "minima": "",
   "instalador": "instalador/Instalar_Log_Contabilite.zip",
-  "instalador_sha256": "1f8ee1cef3ac65a5224b192d17c62e9ad855a94ddc9203af91434f1231bc84df",
-  "instalador_tamanho": 9473778
+  "instalador_sha256": "591ef2f15f22fba3e470e2c0df2df645a6dadcacda2860d463957a8b44b8cf58",
+  "instalador_tamanho": 9667907
  },
- "assinatura": "9BoI0Rv+z5TrWfK6UM783oON506eQQaYdHkqbODOAdB2ygQuDAdFWe8VEcCGEJNReHxPsD57Rh02xskor/5/Ag=="
+ "assinatura": "uY8ZA6WJRowtRfdxGjeaoe5Zfxo2EzdXuIVoL8LnkQg1XhhOZUUEjWM1ugKlfTtrB2Q9rtekz62ppZefVBEoCg=="
 }
